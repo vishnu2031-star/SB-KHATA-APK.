@@ -1,12 +1,16 @@
-SB-KHATA-APK/
-├── .github/workflows/build-apk.yml
-├── app/
-│   ├── src/main/
-│   │   ├── java/com/sbkhata/app/
-│   │   │   ├── MainActivity.kt
-│   │   │   └── UpiNotificationService.kt
-│   │   └── AndroidManifest.xml
-│   └── build.gradle.kts
-├── build.gradle.kts
-├── gradle.properties
-└── settings.gradle.kts
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "SB-KHATA"
+include(":app")
